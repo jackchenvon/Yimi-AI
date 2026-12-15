@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760" fill="none">
+<defs>
+ <linearGradient id="plane" x1="100" y1="50" x2="800" y2="760" gradientUnits="userSpaceOnUse"><stop stop-color="#654b81" stop-opacity=".2"/><stop offset="1" stop-color="#261b37" stop-opacity=".05"/></linearGradient>
+ <linearGradient id="car" x1="320" y1="300" x2="600" y2="560" gradientUnits="userSpaceOnUse"><stop stop-color="#ede8f3"/><stop offset=".5" stop-color="#8c879b"/><stop offset="1" stop-color="#302b3e"/></linearGradient>
+ <linearGradient id="glass"><stop stop-color="#574e6c"/><stop offset="1" stop-color="#14101e"/></linearGradient>
+ <linearGradient id="metal" x1="580" y1="170" x2="780" y2="400" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset=".5" stop-color="#a8a0ba"/><stop offset="1" stop-color="#4c425d"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#a35cdb" stop-opacity=".3"/><stop offset="1" stop-color="#9352c9" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="55" height="55" patternUnits="userSpaceOnUse" patternTransform="matrix(1 .4 -1 .4 480 100)"><path d="M55 0H0V55" stroke="#b092cd" stroke-opacity=".16" stroke-width="1"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="15"/></filter>
+ <filter id="light"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<ellipse cx="503" cy="440" rx="390" ry="280" fill="url(#glow)"/>
+<path d="M40 390 440 140 900 395 490 680Z" fill="url(#plane)" stroke="#aa81ca" stroke-opacity=".2"/>
+<path d="M0 110H900V760H0Z" fill="url(#grid)"/>
+<path d="M72 450 366 272Q411 244 455 271L778 457Q824 485 777 515L514 678" stroke="#82649c" stroke-width="88" stroke-opacity=".13"/>
+<path d="M72 450 366 272Q411 244 455 271L778 457Q824 485 777 515L514 678" stroke="#b88ce0" stroke-width="1" stroke-dasharray="12 13" stroke-opacity=".6"/>
+<path d="M74 450 365 273Q411 245 455 272L778 457Q824 485 777 515L514 678" stroke="#b987ec" stroke-width="104" stroke-opacity=".07"/>
+<path d="m112 386 254-156q47-28 94 1l347 199M23 488l300-182q87-51 167-1l263 154q23 14 0 27L485 653" stroke="#c5a2e5" stroke-opacity=".35"/>
+<!-- abstract digital twin towers -->
+<g stroke="#9a71bf" stroke-opacity=".4" fill="#21192f"><path d="m184 232 46-27 49 27-46 29Z"/><path d="M184 232v105l49 29 46-29V232l-46 29v105"/><path d="m99 290 29-17 30 17-30 18Z"/><path d="M99 290v68l29 18 30-18v-68l-30 18v68"/><path d="m362 113 29-17 30 17-30 18Z"/><path d="M362 113v70l29 18 30-18v-70l-30 18v70"/></g>
+<g stroke="#cda2f3" opacity=".5"><path d="m454 176 38 22 38-22-38-22Z"/><path d="M492 154v-30m-28 62-26 15m82-15 26 15"/></g>
+<!-- vehicle shadow and lidar scan -->
+<ellipse cx="391" cy="477" rx="164" ry="51" fill="#08060d" opacity=".7" filter="url(#blur)"/>
+<g transform="translate(392 425) scale(1 .55)" stroke="#c78af2" opacity=".45"><circle r="118"/><circle r="167" stroke-dasharray="3 7"/><circle r="213" stroke-opacity=".4"/></g>
+<g stroke="#ab73dc" stroke-dasharray="3 7" opacity=".65"><path d="m397 372-194-36m194 36 64-184m-64 184 229 6m-229-6 5 202"/></g>
+<!-- car -->
+<path d="m234 425 78-63q25-22 53-21l100 12q19 1 35 14l63 54q14 12 8 27l-16 36q-5 11-20 14l-107 23q-17 4-33-4L251 460q-20-8-17-35Z" fill="url(#car)" stroke="#b6afc3" stroke-width="1.5"/>
+<path d="m271 411 64-53q12-8 28-8l77 9q16 2 26 10l39 35-104 23Z" fill="#d6d1df"/>
+<path d="m290 407 51-43q8-6 20-5l71 8q14 1 22 9l29 25-82 17Z" fill="url(#glass)" stroke="#c5bccf"/>
+<path d="m369 363 6 49m-42-24 106 14" stroke="#8b7b9b" stroke-opacity=".7"/>
+<path d="m234 425 160 63q16 6 32 2l141-35" stroke="#eee7f8" stroke-opacity=".6"/>
+<path d="m394 490 1 22m30-19 1 22m-177-76 118 47m69-10 118-29" stroke="#3b3348"/>
+<path d="m253 422 34 13m188 36 69-18" stroke="#efdcff" stroke-width="6" stroke-linecap="round"/>
+<path d="m253 422 34 13m188 36 69-18" stroke="#cf90ff" stroke-width="9" filter="url(#light)"/>
+<path d="m305 458 0 11q0 17 13 23 14 6 16-9v-14m159 17v13q0 16 12 13 13-3 15-19v-13" fill="#100d18" stroke="#38313f" stroke-width="5"/>
+<path d="m313 463 2 16m187 10v13" stroke="#9b8aa9" stroke-width="4"/>
+<path d="m310 398-15-3m171 13 14 3" stroke="#d1bfdc" stroke-width="4"/>
+<path d="m388 372 19 2 5 8-23 4Z" fill="#a9a1b8" stroke="#d1bfdc"/>
+<!-- articulated robotic arm platform -->
+<path d="m606 454 81-48 105 59-81 48Z" fill="#211a2d" stroke="#805c9d"/>
+<path d="M606 454v18l105 60 81-49v-18l-81 48Z" fill="#1a1424" stroke="#644678"/>
+<ellipse cx="694" cy="448" rx="47" ry="24" fill="#74617d" stroke="#b3a6c2"/>
+<path d="M648 447v-29h92v29" fill="#4b4058"/>
+<ellipse cx="694" cy="418" rx="46" ry="23" fill="url(#metal)" stroke="#dad0e5"/>
+<path d="m676 413-11-117 35-10 24 120q4 15-18 19-26 2-30-12Z" fill="url(#metal)" stroke="#d9cfe5"/>
+<ellipse cx="683" cy="295" rx="29" ry="27" fill="#b9aec8" stroke="#eee6f7" stroke-width="2"/>
+<ellipse cx="686" cy="295" rx="15" ry="17" fill="#4d385e" stroke="#a17bbd" stroke-width="3"/>
+<path d="m672 279-72-70 29-30 71 99q7 12-4 21-13 8-24-20Z" fill="url(#metal)" stroke="#e2d8ec"/>
+<ellipse cx="614" cy="196" rx="27" ry="24" fill="#bdb3c9" stroke="#eee6f7"/>
+<ellipse cx="611" cy="194" rx="13" ry="13" fill="#78548c" stroke="#d0a6ee" stroke-width="3"/>
+<path d="m596 190-45 40 12 19 60-40" fill="url(#metal)" stroke="#dbd1e5"/>
+<path d="m554 228-16 4-13 22 12 7 14-18 14-2m-10 3-2 18-18 16-9-9 16-15-2-15" stroke="#cfc3db" stroke-width="7" stroke-linejoin="round"/>
+<path d="m535 278 22 13-22 14-23-14Z" fill="#a05bce" fill-opacity=".4" stroke="#e4b8ff"/>
+<path d="M512 291v24l23 14 22-14v-24m-22 14v24" stroke="#c18ce8"/>
+<path d="M535 280v-26" stroke="#deb2ff" stroke-dasharray="2 4"/>
+<!-- annotation labels -->
+<g font-family="monospace" font-size="11" letter-spacing="2" fill="#c1acd2"><path d="m282 369-38-54h-85" stroke="#9673b0"/><text x="141" y="304">AUTONOMOUS MOBILITY</text><path d="m720 316 60-35h80" stroke="#9673b0"/><text x="761" y="267">ROBOTICS</text><text x="477" y="585">PHYSICAL AI</text></g>
+<g fill="#cfa5f1"><circle cx="203" cy="336" r="3"/><circle cx="461" cy="188" r="3"/><circle cx="626" cy="378" r="3"/><circle cx="402" cy="574" r="3"/></g>
+</svg>
