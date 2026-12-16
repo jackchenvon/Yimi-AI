@@ -16,8 +16,11 @@
   });
   document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date().getFullYear());
   for (const key of ['email', 'phone', 'address', 'wechat']) {
-    if (!config[key]) continue;
     document.querySelectorAll(`[data-contact="${key}"]`).forEach(el => {
+      if (!config[key]) {
+        (el.closest('.contact-item') || el).hidden = true;
+        return;
+      }
       el.classList.remove('missing');
       if (key === 'email' || key === 'phone') {
         const link = document.createElement('a');
