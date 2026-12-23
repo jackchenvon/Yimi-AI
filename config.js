@@ -5,6 +5,6 @@ window.YIMI_CONFIG = {
   phone: '',
   address: '',
   wechat: '',
-  posters: { driving: 'assets/autonomous-driving-poster.jpg', robotics: 'assets/multi-robot-poster.jpg', data: 'assets/robot-bev-poster.jpg' },
-  videos: { driving: 'assets/autonomous-driving.mp4', robotics: 'assets/multi-robot-recording.mp4', data: 'assets/robot-bev.mp4' }
+  posters: { driving: 'assets/autonomous-driving-poster.jpg', robotics: 'assets/multi-robot-poster.jpg', data: 'assets/robot-bev-poster.jpg', museum: 'assets/museum-vlm-poster.jpg' },
+  videos: { driving: 'assets/autonomous-driving.mp4', robotics: 'assets/multi-robot-recording.mp4', data: 'assets/robot-bev.mp4', museum: 'assets/museum-vlm.mp4' }
 };
