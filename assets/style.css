@@ -33,3 +33,48 @@
 
 .about-film video{width:100%;height:auto;aspect-ratio:16/9;background:#100d15;border-radius:8px}
 .general-architecture{display:grid;gap:12px;margin-top:30px}.general-layer{display:grid;grid-template-columns:180px 1fr;gap:24px;align-items:center;border:1px solid var(--line);padding:22px 28px;border-radius:6px;background:#fff}.general-layer h3{margin:0;color:var(--purple);font-size:21px}.general-layer p{margin:8px 0 0}.general-sync{padding:12px;text-align:center;color:var(--purple);background:#f6eff9;border-radius:5px}.general-scope article{background:#fff;border-color:var(--line)}.general-scope article p{color:var(--muted)}@media(max-width:760px){.general-layer{grid-template-columns:1fr;gap:10px;padding:20px}.general-layer h3{font-size:19px}}
+.business-step{display:grid;grid-template-columns:25% 1fr;gap:24px;padding:26px 0;border-top:1px solid #ded6e4}
+.business-step h3{margin:0;font-size:21px;color:#71236e}
+.business-step p{margin:0;max-width:740px}
+@media(min-width:761px) and (max-width:1290px){.brand-name{display:none}.nav{gap:18px}}
+@media(min-width:761px) and (max-width:960px){.nav{gap:12px}.nav a{font-size:13px}.nav a.contact-link{padding:8px}.header-inner{gap:10px}.brand img{width:65px}}
+@media(max-width:760px){.business-step{grid-template-columns:1fr;gap:10px}.nav.open{max-height:calc(100dvh - 80px);overflow-y:auto}}
+.training-catalog>p{margin-bottom:32px}
+.training-group{border-top:1px solid var(--line)}
+.training-group:last-child{border-bottom:1px solid var(--line)}
+.training-group summary{cursor:pointer;font-size:clamp(19px,2vw,24px);font-weight:600;padding:22px 0}
+.training-group summary::marker{color:var(--purple)}
+.training-group[open] summary{color:var(--purple)}
+.training-group .cap-grid{padding-bottom:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr))}
+.training-group h4{margin:0 0 12px;font-size:20px}
+.training-group .cap-card p{margin:0 0 20px;font-size:16px}
+.training-group dl{border-top:1px solid var(--line);margin:0;width:100%}
+.training-group dt{font-size:14px;color:var(--purple);font-weight:600;margin:16px 0 4px}
+.training-group dd{margin:0;font-size:16px}
+.service-pyramid,.edge-flow{margin:38px 0 24px}
+.service-pyramid ol{list-style:none;padding:0;margin:0;counter-reset:level}
+.service-pyramid li{display:grid;grid-template-columns:48% 1fr;align-items:center;gap:6%;position:relative;margin:6px 0}
+.service-pyramid li:nth-child(1){--inset:18%;--tone:#a54a96}
+.service-pyramid li:nth-child(2){--inset:14%;--tone:#8f358a}
+.service-pyramid li:nth-child(3){--inset:10%;--tone:#782673}
+.service-pyramid li:nth-child(4){--inset:6%;--tone:#5f225e}
+.service-pyramid li:nth-child(5){--inset:2%;--tone:#401941}
+.tier-name{background:var(--tone);color:white;display:flex;justify-content:center;align-items:center;gap:12px;min-height:116px;font-weight:600;font-size:clamp(16px,1.5vw,21px);clip-path:polygon(var(--inset) 0,calc(100% - var(--inset)) 0,calc(104% - var(--inset)) 100%,calc(var(--inset) - 4%) 100%)}
+.tier-name span{font:500 15px monospace;color:#f2d6f4}
+.tier-copy{position:relative;padding:14px 0}
+.tier-copy:before{content:"";position:absolute;right:103%;top:50%;width:calc(13% + var(--inset));height:1px;background:#d8c6db;z-index:-1}
+.tier-copy p,.edge-flow p,.business-step p{color:#514958;margin:0}
+.tier-copy small{display:block;color:#72226f;font-size:14px;margin-top:5px}
+.service-pyramid figcaption,.edge-flow figcaption{margin-top:22px;font-size:16px;color:#574c60;max-width:900px}
+.edge-node{padding:26px 32px;background:#21162c;border-radius:8px;color:#fff}
+.edge-node h3,.edge-paths strong{font-size:21px;margin:0 0 8px}
+.edge-node p{color:#e6dbea}
+.edge-paths{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:#e1d5e7}
+.edge-paths>div{padding:26px 32px;background:#f5eff8}
+.edge-paths strong{display:block;color:#74206f}
+@media(max-width:900px){
+.service-pyramid li,.edge-paths{grid-template-columns:1fr;gap:0}
+.tier-name{min-height:58px;clip-path:none;border-radius:5px;justify-content:flex-start;padding:12px 16px;font-size:18px}
+.tier-copy{padding:12px 4px 20px}.tier-copy:before{display:none}
+.edge-node,.edge-paths>div{padding:20px}
+}
